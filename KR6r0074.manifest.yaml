@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0074/v1
 canonical_location: https://kanripo.org/bkk/KR6r0074/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 往生西方淨土瑞應傳
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0074_000.yaml, hash: 'sha256:e1fa1bdc0e1e7d1c2ec2c1e5595126f0017c01207a0795e01929f7f6d6022320'}
-  - {seq: 1, filename: KR6r0074_001.yaml, hash: 'sha256:fc65161112e2bfa3fb40035abeb04d4f6f591ddf71b2c1d36335fe8f391a515a'}
+  - {seq: 1, filename: KR6r0074_001.yaml, hash: 'sha256:0d94768b2996753c3164fa79e953a6eda79d57cd06d1c23a986c0bca2a461a87'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6r0074_000.markers.yaml, hash: 'sha256:2784a073883e7c684ae57860dbbef98b7fb9320e7ab0a335530413f6567acadf'}
-  - {seq: 1, role: markers, filename: assets/KR6r0074_001.markers.yaml, hash: 'sha256:86dbd4475cd295a225c9a8c450b7422b99d4a880f275695fe5f54ceb411bdbad'}
+  - {seq: 1, role: markers, filename: assets/KR6r0074_001.markers.yaml, hash: 'sha256:966a986c34e93ee176fe8e9d5255e7348cec804f73d45065d8332be02fe08e97'}
 table_of_contents:
 - ref:
     seq: 1
@@ -533,4 +533,7 @@ table_of_contents:
   label: 48 邵願保
   type: mulu
   level: 1
-hash: sha256:d946ca659e5742196a328d63400e2aa11ec6c17234b3aca547a8e8dd14235598
+hash: sha256:df6f3fad5dbc47a0b4e981349402af9e07cf0baeee28f8ea0bb5c59499802c0e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
